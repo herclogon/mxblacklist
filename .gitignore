@@ -1,0 +1,26 @@
+# Binaries
+/server
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test/build artifacts
+*.test
+*.out
+*.cover
+coverage.*
+/bin
+/build
+/dist
+
+# Modules
+vendor/
+
+# IDE/editor
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
